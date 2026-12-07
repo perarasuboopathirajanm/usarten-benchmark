@@ -1,0 +1,271 @@
+Error trying to connect to socket: closing socket - timed out
+Fetch failed for https://hcltech.com: 
+Fetch failed for https://zomato.com: 
+Fetch failed for https://makemytrip.com: 
+Fetch failed for https://ril.com: 
+Error trying to connect to socket: closing socket - timed out
+Error trying to connect to socket: closing socket - [WinError 10061] No connection could be made because the target machine actively refused it
+Fetch failed for https://amd.com: 
+Error trying to connect to socket: closing socket - timed out
+Error trying to connect to socket: closing socket - [WinError 10061] No connection could be made because the target machine actively refused it
+Error trying to connect to socket: closing socket - timed out
+Error trying to connect to socket: closing socket - [WinError 10061] No connection could be made because the target machine actively refused it
+Fetch failed for https://honda.co.jp: [Errno 11001] getaddrinfo failed
+HIBP check failed for softbank.jp: 
+InternetDB lookup failed: 
+Fetch failed for https://hitachi.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'hitachi.com'. (_ssl.c:1006)
+Fetch failed for https://canon.com: 
+Fetch failed for https://fujitsu.com: [Errno 11001] getaddrinfo failed
+Fetch failed for https://uniqlo.com: 
+Error trying to connect to socket: closing socket - timed out
+Error trying to connect to socket: closing socket - timed out
+Error trying to connect to socket: closing socket - timed out
+Error trying to connect to socket: closing socket - timed out
+Error trying to connect to socket: closing socket - [Errno 11001] getaddrinfo failed
+Error trying to connect to socket: closing socket - [Errno 11001] getaddrinfo failed
+Fetch failed for https://ags.net.in: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'ags.net.in'. (_ssl.c:1006)
+Error trying to connect to socket: closing socket - timed out
+Fetch failed for https://bandocontracting.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)
+Fetch failed for https://capitaloneshoppingcampaign.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)
+Error trying to connect to socket: closing socket - timed out
+Fetch failed for https://link.upnyk.ac.id: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)
+Error trying to connect to socket: closing socket - timed out
+Fetch failed for https://laserbyyas.com.au: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'laserbyyas.com.au'. (_ssl.c:1006)
+Fetch failed for https://localtweets.steinbacherdesign.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+Fetch failed for https://httpszpkeclnpguog.wcnv20.cn: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\101 errorr\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\101 errorr\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Error trying to connect to socket: closing socket - timed out
+Fetch failed for https://apexventurellc.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)
+Fetch failed for https://news.casadelivros.com.br: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'news.casadelivros.com.br'. (_ssl.c:1006)
+Fetch failed for https://1008af1.wcomhost.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+Fetch failed for https://mindbloomcounseling.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'mindbloomcounseling.com'. (_ssl.c:1006)
+Fetch failed for https://demos.sitiomovil.net: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'demos.sitiomovil.net'. (_ssl.c:1006)
+Fetch failed for https://pubg-midas.dns05.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pubg-midas.dns05.com'. (_ssl.c:1006)
+Fetch failed for https://143.95.156.174: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '143.95.156.174'. (_ssl.c:1006)
+Fetch failed for https://rugbystore.shopping: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)
+Fetch failed for https://login.mirosoft-online.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+Fetch failed for https://bot.lectec.com.au: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'bot.lectec.com.au'. (_ssl.c:1006)
+Fetch failed for https://mail.exchange.trokos.eu: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'mail.exchange.trokos.eu'. (_ssl.c:1006)
+Downloading blocklists (used for the good sites only)...
+Finding 100 live phishing sites...
+
+Good sites (expect LOW RISK):
+  [good] infosys.com                              90.8  LOW RISK           
+  [good] tcs.com                                  90.0  LOW RISK           
+  [good] wipro.com                               93.09  LOW RISK           
+  [good] hcltech.com                             84.38  LOW RISK           
+  [good] techmahindra.com                        87.05  LOW RISK           
+  [good] ltimindtree.com                         81.06  LOW RISK           
+  [good] zoho.com                                 94.2  LOW RISK           
+  [good] freshworks.com                          91.55  LOW RISK           
+  [good] razorpay.com                            94.05  LOW RISK           
+  [good] zerodha.com                              79.7  LOW RISK           
+  [good] paytm.com                               83.48  LOW RISK           
+  [good] phonepe.com                             87.05  LOW RISK           
+  [good] swiggy.com                              86.16  LOW RISK           
+  [good] zomato.com                              83.48  LOW RISK           
+  [good] flipkart.com                            84.97  LOW RISK           
+  [good] nykaa.com                               87.05  LOW RISK           
+  [good] groww.in                                93.01  LOW RISK           
+  [good] meesho.com                              89.55  LOW RISK           
+  [good] byjus.com                                87.8  LOW RISK           
+  [good] unacademy.com                            95.8  LOW RISK           
+  [good] policybazaar.com                        84.38  LOW RISK           
+  [good] makemytrip.com                           90.8  LOW RISK           
+  [good] bigbasket.com                           75.98  LOW RISK           
+  [good] urbancompany.com                        97.05  LOW RISK           
+  [good] browserstack.com                        95.05  LOW RISK           
+  [good] chargebee.com                           85.72  LOW RISK           
+  [good] postman.com                             89.55  LOW RISK           
+  [good] hasura.io                               77.99  LOW RISK           
+  [good] icicibank.com                           87.12  LOW RISK           
+  [good] hdfcbank.com                            88.78  LOW RISK           
+  [good] axisbank.com                            89.97  LOW RISK           
+  [good] sbi.co.in                               79.41  LOW RISK           
+  [good] kotak.com                               90.87  LOW RISK           
+  [good] ril.com                                 85.89  LOW RISK           
+  [good] mahindra.com                            87.05  LOW RISK           
+  [good] bajajfinserv.in                          78.3  LOW RISK           
+  [good] tataelxsi.com                           95.05  LOW RISK           
+  [good] dream11.com                             87.05  LOW RISK           
+  [good] cred.club                               85.25  LOW RISK           
+  [good] oyorooms.com                            93.12  LOW RISK           
+  [good] google.com                              88.54  LOW RISK           
+  [good] microsoft.com                           93.93  LOW RISK           
+  [good] apple.com                               84.59  LOW RISK           
+  [good] amazon.com                              88.54  LOW RISK           
+  [good] meta.com                                83.26  LOW RISK           
+  [good] netflix.com                             87.89  LOW RISK           
+  [good] nvidia.com                              91.48  LOW RISK           
+  [good] intel.com                               84.49  LOW RISK           
+  [good] amd.com                                  90.0  LOW RISK           
+  [good] ibm.com                                 92.71  LOW RISK           
+  [good] oracle.com                               90.8  LOW RISK           
+  [good] salesforce.com                          93.39  LOW RISK           
+  [good] adobe.com                               84.32  LOW RISK           
+  [good] cisco.com                               88.72  LOW RISK           
+  [good] dell.com                                93.93  LOW RISK           
+  [good] hp.com                                  86.33  LOW RISK           
+  [good] qualcomm.com                            78.48  LOW RISK           
+  [good] paypal.com                                 68  MEDIUM RISK        Mentioned on a community blocklist (phishunt.io) � likely a 
+  [good] visa.com                                78.95  LOW RISK           
+  [good] mastercard.com                           90.8  LOW RISK           
+  [good] stripe.com                              95.05  LOW RISK           
+  [good] shopify.com                             91.14  LOW RISK           
+  [good] atlassian.com                           95.05  LOW RISK           
+  [good] slack.com                               93.91  LOW RISK           
+  [good] zoom.us                                 90.89  LOW RISK           
+  [good] dropbox.com                             80.83  LOW RISK           
+  [good] github.com                              91.52  LOW RISK           
+  [good] gitlab.com                              94.02  LOW RISK           
+  [good] notion.so                               92.75  LOW RISK           
+  [good] figma.com                               96.58  LOW RISK           
+  [good] canva.com                               87.23  LOW RISK           
+  [good] cloudflare.com                          87.05  LOW RISK           
+  [good] digitalocean.com                        91.22  LOW RISK           
+  [good] mongodb.com                             92.29  LOW RISK           
+  [good] docker.com                               90.8  LOW RISK           
+  [good] datadoghq.com                            95.8  LOW RISK           
+  [good] snowflake.com                           89.55  LOW RISK           
+  [good] databricks.com                          95.05  LOW RISK           
+  [good] openai.com                              95.05  LOW RISK           
+  [good] anthropic.com                           90.39  LOW RISK           
+  [good] sony.co.jp                              91.46  LOW RISK           
+  [good] toyota-global.com                        81.2  LOW RISK           
+  [good] honda.co.jp                             76.25  LOW RISK           
+  [good] nintendo.co.jp                          79.55  LOW RISK           
+  [good] rakuten.co.jp                            82.5  LOW RISK           
+  [good] mercari.com                             89.55  LOW RISK           
+  [good] line.me                                 72.83  LOW RISK           
+  [good] softbank.jp                             66.91  MEDIUM RISK        
+  [good] kddi.com                                 75.7  LOW RISK           
+  [good] hitachi.com                             85.32  LOW RISK           
+  [good] canon.com                               85.23  LOW RISK           
+  [good] fujitsu.com                             89.22  LOW RISK           
+  [good] uniqlo.com                              89.55  LOW RISK           
+  [good] casio.com                               87.05  LOW RISK           
+  [good] sap.com                                 91.25  LOW RISK           
+  [good] siemens.com                             90.39  LOW RISK           
+  [good] adyen.com                               89.55  LOW RISK           
+  [good] spotify.com                             88.72  LOW RISK           
+  [good] booking.com                             85.64  LOW RISK           
+  [good] klarna.com                              87.05  LOW RISK           
+
+Phishing sites, blocklist hidden (expect HIGH RISK):
+  [bad] awek-klantan-hot.kesug.com                 40  HIGH RISK          Free subdomain, not the company's own website
+  [bad] abssolutions.co.id                      75.83  LOW RISK           
+Fetch failed for https://063158e.wcomhost.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+Fetch failed for https://51.161.134.46: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '51.161.134.46'. (_ssl.c:1006)
+  [bad] kibanyiguinee.info                      75.27  LOW RISK           
+  [bad] bet958z.com                                35  HIGH RISK          Random-looking address
+  [bad] facility-trust.com                      80.23  LOW RISK           
+  [bad] bortomanbangla24.com                       60  MEDIUM RISK        No independent evidence the company is established (registry
+  [bad] greatpak.com                             74.2  LOW RISK           
+  [bad] anukulfoundation.org                    77.62  LOW RISK           
+  [bad] autoatendimento.caixaresidencial.com.br   73.8  LOW RISK           
+  [bad] neymarjr.hostfree.pw                    72.41  LOW RISK           
+  [bad] epworthlocalboard.co.zw                 80.89  LOW RISK           
+  [bad] office365.us.admin-mcas-gov.ms             20  HIGH RISK          Uses the name 'office365' without being office365
+  [bad] janalyq.asia                               35  HIGH RISK          No identity, no contact details, and a disposable-looking ad
+  [bad] 03a369d9ececdbd69e20bab147800d2c.serveo.net     30  HIGH RISK          Several phishing signs together
+  [bad] post.nationalrent.ru                       15  HIGH RISK          Asks for a password while showing 'outlook'
+  [bad] coompone.com                            71.49  LOW RISK           
+  [bad] dhermer.com                             86.16  LOW RISK           
+  [bad] orbittourism.in                         78.15  LOW RISK           
+  [bad] ee83659.com                                34  HIGH RISK          Random-looking address
+  [bad] ags.net.in                              80.12  LOW RISK           
+  [bad] grupo-ichiban.com                       77.56  LOW RISK           
+  [bad] broeschcpapaulbroesch.sharefile.com      75.0  LOW RISK           
+  [bad] honglidaoju.com                          73.7  LOW RISK           
+  [bad] bandocontracting.com                    73.16  LOW RISK           
+  [bad] capitaloneshoppingcampaign.com          72.82  LOW RISK           
+  [bad] abhishek-achuthan.github.io                40  HIGH RISK          Free subdomain, not the company's own website
+  [bad] 365ee365.com                               35  HIGH RISK          Random-looking address
+  [bad] icon.sg                                 80.68  LOW RISK           
+  [bad] link.upnyk.ac.id                        68.45  MEDIUM RISK        
+  [bad] laserbyyas.com.au                       69.58  MEDIUM RISK        
+  [bad] kgjph0nh0t.qwo231sdx.club                  35  HIGH RISK          No identity, no contact details, and a disposable-looking ad
+  [bad] localtweets.steinbacherdesign.com          35  HIGH RISK          Broken or untrusted HTTPS
+  [bad] mitindore.co.in                          73.8  LOW RISK           
+  [bad] oberiba.pl                              76.71  LOW RISK           
+  [bad] laphagroup.com                          80.87  LOW RISK           
+  [bad] nuclearnews.it                          74.57  LOW RISK           
+  [bad] 84essd22iq2l3ycxzne.qwo231sdx.club         35  HIGH RISK          No identity, no contact details, and a disposable-looking ad
+  [bad] giggexpress.ca                          94.58  LOW RISK           
+  [bad] dakshinbanglacollege.edu.bd             72.12  LOW RISK           
+  [bad] davidgpalmer.co.uk                      85.54  LOW RISK           
+  [bad] ntptcz-cz.blogspot.com.co                  35  HIGH RISK          Free subdomain, not the company's own website
+  [bad] insta-videos.kesug.com                     40  HIGH RISK          Free subdomain, not the company's own website
+  [bad] gauravsingh1281.github.io                  30  HIGH RISK          Several phishing signs together
+  [bad] pooldeckdr.com                          84.45  LOW RISK           
+  [bad] sate.su                                 78.33  LOW RISK           
+  [bad] dappcoin.pro                               45  MEDIUM RISK        No verifiable identity and no contact details
+  [bad] instagram5.webou.net                       20  HIGH RISK          Uses the name 'instagram' without being instagram
+  [bad] viethoney.com.vn                        78.18  LOW RISK           
+  [bad] sardinagolfodecalifornia.org            75.48  LOW RISK           
+  [bad] paulovapalacios.com                     70.35  LOW RISK           
+  [bad] rthmv.blogspot.am                          40  HIGH RISK          Free subdomain, not the company's own website
+  [bad] httpszpkeclnpguog.wcnv20.cn                35  HIGH RISK          Broken or untrusted HTTPS
+  [bad] 65hc3k.qwo231sdx.club                      35  HIGH RISK          Random-looking address
+  [bad] desk.dothome.co.kr                         50  MEDIUM RISK        Password form on an unknown website
+  [bad] 2jvng4.qwo231sdx.club                      35  HIGH RISK          Broken or untrusted HTTPS
+  [bad] 420-thailand.com                         76.8  LOW RISK           
+  [bad] fbfsz.blogspot.am                          40  HIGH RISK          Free subdomain, not the company's own website
+  [bad] aarizllc.com                               60  MEDIUM RISK        No independent evidence the company is established (registry
+  [bad] lhibibzcdyal.blogspot.ca                   35  HIGH RISK          Free subdomain, not the company's own website
+  [bad] aafarmsinc.com                          74.94  LOW RISK           
+  [bad] ntcz-centr.blogspot.ca                     35  HIGH RISK          Free subdomain, not the company's own website
+  [bad] ms-canis.securen.net                    72.92  LOW RISK           
+  [bad] javisadecoracion.com                    78.29  LOW RISK           
+  [bad] habitstudying.info                      76.31  LOW RISK           
+  [bad] affectepic.com                           70.6  LOW RISK           
+  [bad] 2525555maaa.hyperphp.com                   30  HIGH RISK          Several phishing signs together
+  [bad] fitarenovation.com                       74.4  LOW RISK           
+  [bad] ekarigarclients.com                      70.3  LOW RISK           
+  [bad] apexventurellc.com                      71.37  LOW RISK           
+  [bad] 95cp000.com                                35  HIGH RISK          Random-looking address
+  [bad] piu.ma                                   87.5  LOW RISK           
+  [bad] news.casadelivros.com.br                70.97  LOW RISK           
+  [bad] estudiocabiche.com.ar                   83.03  LOW RISK           
+  [bad] case-id-1000228258153.counselschambers.co.uk     45  MEDIUM RISK        No verifiable identity and no contact details
+  [bad] 1008af1.wcomhost.com                       25  HIGH RISK          Several phishing signs together
+  [bad] mindbloomcounseling.com                 78.68  LOW RISK           
+  [bad] demos.sitiomovil.net                    69.77  MEDIUM RISK        
+  [bad] golfgspot.com                           85.74  LOW RISK           
+  [bad] pubg-midas.dns05.com                       25  HIGH RISK          Several phishing signs together
+  [bad] 5xorz2n8qlrgx0w.qwo231sdx.club             35  HIGH RISK          Random-looking address
+  [bad] kleinanzeigen.pay-4.pro                    45  MEDIUM RISK        No verifiable identity and no contact details
+  [bad] dpitisociety.in                         70.01  LOW RISK           
+  [bad] 8u4es34l9tvczycqrlccxcbl.qwo231sdx.club     35  HIGH RISK          Random-looking address
+  [bad] dhl24.com.pl                            76.94  LOW RISK           
+  [bad] 143.95.156.174                          58.89  MEDIUM RISK        
+  [bad] rugbystore.shopping                     71.96  LOW RISK           
+  [bad] liceolibanes.edu.ec                     70.32  LOW RISK           
+  [bad] bestbettspools.com                      73.38  LOW RISK           
+  [bad] casascommsa.com.mx                      77.01  LOW RISK           
+  [bad] login.mirosoft-online.com                   5  HIGH RISK          Several phishing signs together
+  [bad] bot.lectec.com.au                          35  HIGH RISK          Broken or untrusted HTTPS
+  [bad] mail.exchange.trokos.eu                 67.38  MEDIUM RISK        
+  [bad] barumaltea.com                          74.77  LOW RISK           
+  [bad] pinge234.blogspot.com                      35  HIGH RISK          Free subdomain, not the company's own website
+  [bad] 063158e.wcomhost.com                       25  HIGH RISK          Several phishing signs together
+  [bad] respin.limepainting.com                 77.92  LOW RISK           
+  [bad] 51.161.134.46                              35  HIGH RISK          Broken or untrusted HTTPS
+  [bad] dam-test.att.orangelogic.com               40  HIGH RISK          Password form on an unknown website
+  [bad] basedirection.com                          35  HIGH RISK          No identity, no contact details, and a disposable-looking ad
+  [bad] acc88109143.daimonsartstuff.com            55  MEDIUM RISK        Random-looking address
+
+================ RESULT ================
+Good sites rated LOW RISK   : 98/100   (wrongly HIGH RISK: 0)
+Phishing caught (HIGH RISK) : 36/100
+Phishing flagged (HIGH+MED) : 48/100   (wrongly LOW RISK: 52)
+Accuracy (strict)           : 67%
+Accuracy (flagged counts)   : 73%
+All of this is WITHOUT the scam blocklists. With them on, every listed site is capped at 15 (HIGH RISK).
