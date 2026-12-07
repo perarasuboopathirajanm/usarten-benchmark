@@ -53,7 +53,7 @@ Every run draws a **different random 100 phishing sites.** The quality metrics t
 - Phishing caught as HIGH: **31 → 36**
 - Strict accuracy: **63 % → 67 %**
 
-Only the *flagged total* fell, because Round 3's random batch happened to contain **more hacked real-business sites** (≈52, vs ≈40 in Round 2) — legitimate domains like `pooldeckdr.com` or `mindbloomcounseling.com` that were compromised and have the phishing hidden on an inner page. Their homepage looks completely normal, so **no homepage-only check can catch them** — only a blocklist can, and the live site has blocklists on.
+Only the *flagged total* fell, because Round 3's random batch happened to contain **more hacked real-business sites** (≈52, vs ≈40 in Round 2) — ordinary legitimate sites (for example a pool-service company and a counseling practice) that were **compromised**, with the phishing hidden on an inner page. Their homepage looks completely normal, so **no homepage-only check can catch them** — only a blocklist can, and the live site has blocklists on. *(These businesses are victims, not scammers, so this report never names them.)*
 
 In short: harder quiz, not a worse engine. Caught-as-HIGH went *up*.
 
@@ -62,11 +62,11 @@ In short: harder quiz, not a worse engine. Caught-as-HIGH went *up*.
 ## What it catches well (examples from the runs)
 
 - `login.mirosoft-online.com` → **5** (misspelled Microsoft)
-- `basedirection.com` → HIGH ("no identity, no contact, disposable address")
-- `facepook.epizy.com` → **5** (fake Facebook on free host, data sent to a Telegram bot)
-- `sspl.com.au…sspl.com.au` → HIGH (address hides a fake name at the start)
-- random `.club` / free-host `blogspot` / `.cc` sites → HIGH
-- IP-logger links (grabify.link, iplogger.org) → HIGH
+- `facepook.epizy.com` → **5** (fake Facebook on a free host, data sent to a Telegram bot)
+- a brand-new site with no identity and no contact details on a throwaway domain → HIGH
+- an address that repeats a real company's name at the start to look legitimate → HIGH
+- random-looking names on `.club` / free-host `blogspot` / `.cc` → HIGH
+- IP-logger / tracking-link services (grabify-style) → HIGH
 
 ## What it can't catch alone (needs blocklists)
 Hacked legitimate sites — real, old `.com` domains with a clean homepage and the phishing on a subpage. On the live site, the always-on blocklists (URLhaus, and optional VirusTotal / Google Safe Browsing) catch these.
